@@ -21,7 +21,7 @@ git clone <YOUR_GITHUB_REPOSITORY_URL>
 cd <REPOSITORY_DIRECTORY>
 ```
 
-No GitHub URL was included in the supplied instructions, so this workspace project does not guess or clone a separate remote repository. The Hugging Face model remains `bkai-foundation-models/vietnamese-bi-encoder` as specified.
+The notebook bootstraps `https://github.com/NoBugNoPain500/rag.git` if it is not already running in a checkout. That repository must contain this pipeline (`config.yaml`, `src/`) and the expected CSVs under `data/raw/`. The Hugging Face model remains `bkai-foundation-models/vietnamese-bi-encoder` as specified.
 
 ## Run from the beginning
 

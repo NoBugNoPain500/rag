@@ -32,7 +32,7 @@ def main():
     assert set(tr.label)==set(va.label)
     cols=['anchor','positive','hard_negative']
     assert not (set(tr[cols].to_numpy().ravel()) & set(va[cols].to_numpy().ravel()))
-    assert not (set(df[cols].to_numpy().ravel()) & set(test.query.astype(str)))
+    assert not (set(df[cols].to_numpy().ravel()) & set(test['query'].astype(str)))
     out_train,out_valid=path('train',cfg),path('valid',cfg)
     out_train.parent.mkdir(parents=True,exist_ok=True)
     tr.to_csv(out_train,index=False); va.to_csv(out_valid,index=False)
