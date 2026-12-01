@@ -4,6 +4,7 @@ vncorenlp_dir: resources/vncorenlp
 paths:
   triplets: data/raw/rag_router_triplets_600.csv
   test: data/raw/rag_test_dataset_100.csv
+  labeled: data/processed/labeled_texts.csv
   train: data/splits/train.csv
   valid: data/splits/valid.csv
   seg_cache: data/seg_cache.json
