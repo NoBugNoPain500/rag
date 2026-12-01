@@ -1,0 +1,101 @@
+﻿id,query,label
+1,Thời gian thử việc tối đa đối với vị trí nhân viên kỹ thuật là bao lâu?,factual_lookup
+2,Chính sách hoàn tiền áp dụng trong vòng bao nhiêu ngày kể từ khi nhận hàng?,factual_lookup
+3,Ai là người chịu trách nhiệm phê duyệt ngân sách marketing quý 3?,factual_lookup
+4,Mức phụ cấp ăn trưa hiện tại của công ty là bao nhiêu tiền một ngày?,factual_lookup
+5,Định nghĩa chỉ số NPS trong đo lường sự hài lòng khách hàng là gì?,factual_lookup
+6,Hệ thống hỗ trợ những phương thức thanh toán trực tuyến nào?,factual_lookup
+7,Hạn mức chuyển khoản tối đa trong ngày của tài khoản tiêu chuẩn là bao nhiêu?,factual_lookup
+8,Địa chỉ trụ sở chính của chi nhánh miền Nam nằm ở quận nào?,factual_lookup
+9,Điều kiện để khách hàng được nâng hạng lên thẻ thành viên Vàng là gì?,factual_lookup
+10,Thời hạn bảo hành tiêu chuẩn cho dòng sản phẩm pin dự phòng là mấy tháng?,factual_lookup
+11,Ngày nghỉ lễ Quốc khánh năm nay nhân viên được nghỉ tổng cộng mấy ngày?,factual_lookup
+12,Dung lượng lưu trữ tối đa của gói dịch vụ doanh nghiệp là bao nhiêu GB?,factual_lookup
+13,Bộ phận nào quản lý danh sách tài sản thiết bị văn phòng?,factual_lookup
+14,Tỷ lệ chiết khấu dành cho đơn hàng sỉ từ 500 sản phẩm trở lên là bao nhiêu?,factual_lookup
+15,Mã lỗi E402 trên thiết bị đầu cuối có ý nghĩa gì?,factual_lookup
+16,Giờ làm việc hành chính của trung tâm chăm sóc khách hàng bắt đầu từ mấy giờ?,factual_lookup
+17,Tiêu chuẩn bảo mật dữ liệu nào đang được áp dụng cho hệ thống lưu trữ đám mây?,factual_lookup
+18,Số điện thoại đường dây nóng hỗ trợ sự cố kỹ thuật khẩn cấp là số nào?,factual_lookup
+19,Phí vận chuyển nội thành cho đơn hàng dưới 300.000 đồng được tính như thế nào?,factual_lookup
+20,Tài liệu hướng dẫn sử dụng API phiên bản mới nhất được cập nhật vào ngày nào?,factual_lookup
+21,Quy định về trang phục làm việc tại văn phòng vào thứ Sáu hàng tuần là gì?,factual_lookup
+22,Những loại giấy tờ nào cần nộp khi làm thủ tục thanh toán công tác phí?,factual_lookup
+23,Mức phạt chậm thanh toán hóa đơn dịch vụ sau ngày đến hạn là bao nhiêu phần trăm?,factual_lookup
+24,Có bao nhiêu ngày phép năm dành cho nhân viên làm việc đủ 12 tháng?,factual_lookup
+25,Ngôn ngữ lập trình chính được sử dụng để phát triển dịch vụ backend này là gì?,factual_lookup
+26,Làm thế nào để đặt lại mật khẩu tài khoản khi quên email đăng ký?,procedural_howto
+27,Quy trình xin nghỉ phép dài ngày trên hệ thống nội bộ gồm những bước nào?,procedural_howto
+28,Hướng dẫn tôi cách xuất báo cáo doanh thu theo tháng ra file Excel.,procedural_howto
+29,Các bước xử lý khi phát hiện hàng giao đến bị móp méo hoặc thiếu số lượng là gì?,procedural_howto
+30,Làm sao để tích hợp cổng thanh toán mới vào website bán hàng hiện tại?,procedural_howto
+31,Cách đăng ký cấp lại thẻ ra vào văn phòng khi bị làm mất?,procedural_howto
+32,Hướng dẫn từng bước cấu hình xác thực hai lớp cho tài khoản quản trị.,procedural_howto
+33,Thủ tục yêu cầu xuất hóa đơn giá trị gia tăng điện tử sau khi mua hàng gồm những gì?,procedural_howto
+34,Làm thế nào để hủy gia hạn tự động gói cước trước kỳ thanh toán tiếp theo?,procedural_howto
+35,Quy trình tiếp nhận và phản hồi khiếu nại của khách hàng VIP diễn ra ra sao?,procedural_howto
+36,Cách tạo khóa API mới và phân quyền truy cập chỉ đọc cho đối tác?,procedural_howto
+37,Hướng dẫn tôi cách đồng bộ dữ liệu danh bạ từ ứng dụng di động lên máy tính.,procedural_howto
+38,Các bước kiểm tra tình trạng bảo hành sản phẩm thông qua số serial là gì?,procedural_howto
+39,Làm sao để chuyển quyền sở hữu dự án cho một thành viên khác trong nhóm?,procedural_howto
+40,Quy trình nghiệm thu và bàn giao sản phẩm phần mềm cho khách hàng gồm mấy giai đoạn?,procedural_howto
+41,Cách khắc phục lỗi không nhận được mã OTP gửi về số điện thoại?,procedural_howto
+42,Hướng dẫn quy trình đề xuất mua sắm trang thiết bị mới cho phòng ban.,procedural_howto
+43,Làm thế nào để khôi phục dữ liệu đã xóa nhầm trong vòng 30 ngày qua?,procedural_howto
+44,Các bước đăng ký tham gia chương trình đào tạo nội bộ dành cho nhân viên mới?,procedural_howto
+45,Cách thiết lập cảnh báo tự động khi chi phí quảng cáo vượt ngân sách ngày?,procedural_howto
+46,Sự khác biệt chính giữa gói dịch vụ Tiêu chuẩn và gói Nâng cao là gì?,reasoning_comparison
+47,Tại sao doanh thu quý 2 tăng trưởng nhưng lợi nhuận ròng lại giảm so với quý 1?,reasoning_comparison
+48,So sánh ưu và nhược điểm giữa việc lưu trữ dữ liệu tại chỗ và trên đám mây.,reasoning_comparison
+49,Nếu khách hàng hủy đơn sau khi hàng đã xuất kho thì chi phí vận chuyển được tính cho bên nào?,reasoning_comparison
+50,Điểm khác nhau cơ bản giữa hợp đồng lao động xác định thời hạn và không xác định thời hạn là gì?,reasoning_comparison
+51,Nguyên nhân nào dẫn đến tỷ lệ rời bỏ ứng dụng tăng cao trong tuần vừa qua?,reasoning_comparison
+52,So sánh hiệu quả chi phí giữa hai hình thức vận chuyển nhanh và vận chuyển tiết kiệm.,reasoning_comparison
+53,Trường hợp nhân viên đi công tác vào ngày lễ thì cách tính lương làm thêm giờ áp dụng như thế nào?,reasoning_comparison
+54,Đánh giá tác động của việc thay đổi chính sách đổi trả đến tỷ lệ giữ chân khách hàng.,reasoning_comparison
+55,Sự khác biệt về quyền truy cập giữa vai trò Biên tập viên và Quản trị viên là gì?,reasoning_comparison
+56,Vì sao hệ thống thường xuyên bị chậm vào khung giờ từ 9 giờ đến 10 giờ sáng?,reasoning_comparison
+57,Đối chiếu điều khoản bảo mật giữa phiên bản hợp đồng năm 2025 và năm 2026 có gì thay đổi?,reasoning_comparison
+58,Khi nào nên sử dụng tìm kiếm từ khóa truyền thống thay vì tìm kiếm ngữ nghĩa?,reasoning_comparison
+59,Nếu ngân sách giảm 20% thì những hạng mục chi tiêu nào cần ưu tiên cắt giảm trước?,reasoning_comparison
+60,Phân tích mối liên hệ giữa thời gian phản hồi hỗ trợ và điểm đánh giá hài lòng của người dùng.,reasoning_comparison
+61,So sánh quy trình phê duyệt chi phí dưới 10 triệu đồng và trên 50 triệu đồng.,reasoning_comparison
+62,Tại sao một số tài liệu PDF scan không thể trích xuất được văn bản chính xác?,reasoning_comparison
+63,Khác biệt giữa bảo hành chính hãng và bảo hành mở rộng tại cửa hàng là gì?,reasoning_comparison
+64,Nếu sản phẩm hết hàng tại kho Hà Nội nhưng còn ở kho Đà Nẵng thì hệ thống xử lý đơn ra sao?,reasoning_comparison
+65,So sánh tốc độ xử lý và độ chính xác của hai mô hình phân loại văn bản hiện tại.,reasoning_comparison
+66,Tóm tắt các điểm thay đổi quan trọng nhất trong nội quy lao động mới ban hành.,summarization
+67,Liệt kê ngắn gọn 5 rủi ro chính được đề cập trong báo cáo kiểm toán quý vừa rồi.,summarization
+68,Trích xuất toàn bộ các mốc thời gian và hạn chót có trong biên bản cuộc họp hôm qua.,summarization
+69,Tóm lược nội dung chính của chính sách bảo vệ dữ liệu cá nhân trong 3 gạch đầu dòng.,summarization
+70,Tổng hợp các ý kiến phản hồi tiêu cực phổ biến nhất của khách hàng trong tháng 10.,summarization
+71,Rút gọn đoạn mô tả tính năng sản phẩm sau thành một đoạn giới thiệu dưới 50 từ.,summarization
+72,Liệt kê danh sách các điều kiện bắt buộc để được xét duyệt khoản vay doanh nghiệp.,summarization
+73,"Tóm tắt kết quả kinh doanh nổi bật của ba khu vực miền Bắc, Trung, Nam.",summarization
+74,Trích xuất các chỉ số KPI cốt lõi dành cho đội ngũ kinh doanh trong năm nay.,summarization
+75,Tổng hợp những quyền lợi chính mà nhân viên nhận được trong gói bảo hiểm sức khỏe.,summarization
+76,Cái đó xử lý như thế nào cho đúng quy định?,ambiguous
+77,Cho tôi xem báo cáo của tháng trước.,ambiguous
+78,Phí dịch vụ này tính bao nhiêu vậy?,ambiguous
+79,Làm sao để sửa lỗi này nhanh nhất?,ambiguous
+80,Thời gian áp dụng chính sách mới bắt đầu từ khi nào?,ambiguous
+81,Gửi cho tôi thông tin liên hệ của bộ phận phụ trách.,ambiguous
+82,Cái nào tốt hơn cho trường hợp của bên mình?,ambiguous
+83,Kiểm tra giúp tôi trạng thái của hồ sơ vừa nộp.,ambiguous
+84,Quy định về mức giới hạn hiện tại là bao nhiêu?,ambiguous
+85,Tại sao yêu cầu của tôi lại bị từ chối?,ambiguous
+86,Dự báo giá vàng thế giới vào tuần tới sẽ tăng hay giảm?,out_of_scope
+87,Viết giúp tôi một bài thơ lục bát về mùa thu Hà Nội.,out_of_scope
+88,Công thức nấu món phở bò truyền thống chuẩn vị miền Bắc là gì?,out_of_scope
+89,Ai là đội vô địch giải bóng đá Ngoại hạng Anh mùa giải 2024–2025?,out_of_scope
+90,Tư vấn giúp tôi phác đồ điều trị bệnh đau dạ dày cấp tính tại nhà.,out_of_scope
+91,Hướng dẫn cách đầu tư cổ phiếu sinh lời cao cho người mới bắt đầu.,out_of_scope
+92,Thời tiết ngày mai tại thành phố Hải Phòng có mưa không?,out_of_scope
+93,Giải thích định lý bất toàn của Gödel trong toán học logic.,out_of_scope
+94,Gợi ý 5 địa điểm du lịch tự túc hấp dẫn ở Đà Lạt trong 3 ngày.,out_of_scope
+95,Dịch giúp tôi đoạn văn bản tiếng Nhật này sang tiếng Pháp.,out_of_scope
+96,"Xin chào, hôm nay bạn khỏe không?",chitchat
+97,Cảm ơn bạn rất nhiều vì đã hỗ trợ nhiệt tình nhé!,chitchat
+98,Bạn có thể giúp tôi những công việc gì?,chitchat
+99,"Chào buổi sáng, chúc bạn một ngày làm việc hiệu quả!",chitchat
+100,"Tạm biệt nhé, hẹn gặp lại bạn sau.",chitchat

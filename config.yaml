@@ -1,0 +1,29 @@
+seed: 42
+model_name: bkai-foundation-models/vietnamese-bi-encoder
+vncorenlp_dir: resources/vncorenlp
+paths:
+  triplets: data/raw/rag_router_triplets_600.csv
+  test: data/raw/rag_test_dataset_100.csv
+  train: data/splits/train.csv
+  valid: data/splits/valid.csv
+  seg_cache: data/seg_cache.json
+split:
+  valid_ratio: 0.2
+  near_dup_cosine: 0.80
+encoder:
+  epochs: 5
+  batch_size: 16
+  lr: 2.0e-5
+  warmup_ratio: 0.1
+  triplet_margin: 0.3
+  max_seq_length: null
+head:
+  C_grid: [0.1, 1, 10, 100]
+label_map_test_to_train:
+  factual_lookup: single_hop
+  procedural_howto: single_hop
+  reasoning_comparison: multi_hop
+  summarization: global_summary
+  ambiguous: ambiguous
+  out_of_scope: chitchat_oos
+  chitchat: chitchat_oos

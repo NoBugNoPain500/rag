@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+resources/vncorenlp/
+models/encoder_triplet/
+models/_runs/
+models/head.joblib
+models/baseline_head.joblib
+reports/*.json
+reports/*.csv
