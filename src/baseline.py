@@ -18,6 +18,8 @@ def main():
     score,C,clf,pred=best; labels=list(clf.classes_)
     save_json({'accuracy':accuracy_score(vy,pred),'macro_f1':score,'selected_C':C,'classification_report':classification_report(vy,pred,labels=labels,zero_division=0,output_dict=True),'confusion_matrix':confusion_matrix(vy,pred,labels=labels).tolist(),'labels':labels},ROOT/'reports/baseline_metrics.json')
     import joblib
-    joblib.dump({'classifier':clf,'labels':labels,'C':C,'model_name':cfg['model_name'],'seed':cfg['seed']},ROOT/'models/baseline_head.joblib')
+    out_model=ROOT/'models/baseline_head.joblib'
+    out_model.parent.mkdir(parents=True,exist_ok=True)
+    joblib.dump({'classifier':clf,'labels':labels,'C':C,'model_name':cfg['model_name'],'seed':cfg['seed']},out_model)
     print('Baseline valid:',score,C)
 if __name__=='__main__': main()

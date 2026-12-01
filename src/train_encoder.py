@@ -6,6 +6,8 @@ from src.common import load_config, path, ROOT, seed_everything, add_segmented, 
 
 def main():
     cfg=load_config(); seed_everything(cfg['seed'])
+    (ROOT/'reports').mkdir(parents=True,exist_ok=True)
+    (ROOT/'models').mkdir(parents=True,exist_ok=True)
     tr=add_segmented(pd.read_csv(path('train',cfg)),['anchor','positive','hard_negative'],cfg)
     va=add_segmented(pd.read_csv(path('valid',cfg)),['anchor','positive','hard_negative'],cfg)
     model=SentenceTransformer(cfg['model_name'])

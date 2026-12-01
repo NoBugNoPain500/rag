@@ -24,6 +24,8 @@ def main():
     metrics={'accuracy':accuracy_score(vy,pred),'macro_f1':score,'selected_C':C,'classification_report':report,'confusion_matrix':confusion_matrix(vy,pred,labels=labels).tolist(),'labels':labels,'fit_train_plus_valid':False}
     save_json(metrics,ROOT/'reports/valid_metrics.json')
     import joblib
-    joblib.dump({'classifier':clf,'labels':labels,'C':C,'encoder_path':'models/encoder_triplet','seed':cfg['seed'],'label_map_test_to_train':cfg['label_map_test_to_train']},ROOT/'models/head.joblib')
+    out_model=ROOT/'models/head.joblib'
+    out_model.parent.mkdir(parents=True,exist_ok=True)
+    joblib.dump({'classifier':clf,'labels':labels,'C':C,'encoder_path':'models/encoder_triplet','seed':cfg['seed'],'label_map_test_to_train':cfg['label_map_test_to_train']},out_model)
     print(metrics)
 if __name__=='__main__': main()
